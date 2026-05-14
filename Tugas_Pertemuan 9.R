@@ -10,3 +10,9 @@ min(mtcars$mpg)
 
 #Coba buat boxplot
 boxplot(mtcars$mpg)
+
+# Tambahan di branch Grafik-grafik
+hist(mtcars$mpg, 
+     main = "Distribusi Miles Per Gallon",
+     xlab = "MPG", 
+     col = "skyblue")
