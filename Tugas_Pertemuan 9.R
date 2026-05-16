@@ -17,3 +17,4 @@ hist(mtcars$mpg,
      xlab = "MPG", 
      col = "skyblue")
 # Ini revisi di branch baru
+# Update diedit langsung dari GitHub
