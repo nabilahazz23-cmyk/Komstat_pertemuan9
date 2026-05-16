@@ -16,3 +16,4 @@ hist(mtcars$mpg,
      main = "Distribusi Miles Per Gallon",
      xlab = "MPG", 
      col = "skyblue")
+# Ini revisi di branch baru
